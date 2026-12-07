@@ -1,0 +1,13 @@
+{
+  "name": "pavan-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio with an Express contact form API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
